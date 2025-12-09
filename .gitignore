@@ -1,0 +1,48 @@
+node_modules
+dist
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# IDE
+.idea/
+*.iml
+*.iws
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+logs/
+*.log
+app.log
+app-full.log
+
+# Environment variables
+.env
+.env.local
+backend/.env
+
+# OS
+Thumbs.db
+aws/terraform/.terraform/

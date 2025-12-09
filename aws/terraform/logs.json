@@ -1,0 +1,1201 @@
+{
+    "events": [
+        {
+            "timestamp": 1764640516078,
+            "message": "2025-12-02 01:55:16 - Securing POST /auth/register",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516078,
+            "message": "2025-12-02 01:55:16 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516078,
+            "message": "2025-12-02 01:55:16 - Secured POST /auth/register",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "2025-12-02 01:55:16 - Runtime exception: Email already registered",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "java.lang.RuntimeException: Email already registered",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat com.campusmarketplace.application.service.AuthService.register(AuthService.java:34)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(Unknown Source)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat java.base/java.lang.reflect.Method.invoke(Unknown Source)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:355)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:379)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:768)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:720)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat com.campusmarketplace.application.service.AuthService$$SpringCGLIB$$0.register(<generated>)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat com.campusmarketplace.presentation.controller.AuthController.register(AuthController.java:25)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(Unknown Source)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat java.base/java.lang.reflect.Method.invoke(Unknown Source)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$FilterObservation$SimpleFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:479)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:340)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator.lambda$wrapSecured$0(ObservationFilterChainDecorator.java:82)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:128)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:100)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:131)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat com.campusmarketplace.infrastructure.security.JwtAuthenticationFilter.doFilterInternal(JwtAuthenticationFilter.java:71)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$0(ObservationFilterChainDecorator.java:323)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:224)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:195)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:230)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:362)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:278)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:113)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640516098,
+            "message": "\tat java.base/java.lang.Thread.run(Unknown Source)",
+            "ingestionTime": 1764640516920
+        },
+        {
+            "timestamp": 1764640522483,
+            "message": "2025-12-02 01:55:22 - Securing GET /actuator/health",
+            "ingestionTime": 1764640526937
+        },
+        {
+            "timestamp": 1764640522483,
+            "message": "2025-12-02 01:55:22 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640526937
+        },
+        {
+            "timestamp": 1764640522484,
+            "message": "2025-12-02 01:55:22 - Secured GET /actuator/health",
+            "ingestionTime": 1764640526937
+        },
+        {
+            "timestamp": 1764640522620,
+            "message": "2025-12-02 01:55:22 - Securing GET /actuator/health",
+            "ingestionTime": 1764640526937
+        },
+        {
+            "timestamp": 1764640522620,
+            "message": "2025-12-02 01:55:22 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640526937
+        },
+        {
+            "timestamp": 1764640522621,
+            "message": "2025-12-02 01:55:22 - Secured GET /actuator/health",
+            "ingestionTime": 1764640526937
+        },
+        {
+            "timestamp": 1764640522672,
+            "message": "2025-12-02 01:55:22 - Securing GET /actuator/health",
+            "ingestionTime": 1764640526937
+        },
+        {
+            "timestamp": 1764640522673,
+            "message": "2025-12-02 01:55:22 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640526937
+        },
+        {
+            "timestamp": 1764640522673,
+            "message": "2025-12-02 01:55:22 - Secured GET /actuator/health",
+            "ingestionTime": 1764640526937
+        },
+        {
+            "timestamp": 1764640537341,
+            "message": "2025-12-02 01:55:37 - Securing HEAD /actuator/health",
+            "ingestionTime": 1764640541942
+        },
+        {
+            "timestamp": 1764640537341,
+            "message": "2025-12-02 01:55:37 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640541942
+        },
+        {
+            "timestamp": 1764640537342,
+            "message": "2025-12-02 01:55:37 - Secured HEAD /actuator/health",
+            "ingestionTime": 1764640541942
+        },
+        {
+            "timestamp": 1764640552512,
+            "message": "2025-12-02 01:55:52 - Securing GET /actuator/health",
+            "ingestionTime": 1764640556937
+        },
+        {
+            "timestamp": 1764640552513,
+            "message": "2025-12-02 01:55:52 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640556937
+        },
+        {
+            "timestamp": 1764640552513,
+            "message": "2025-12-02 01:55:52 - Secured GET /actuator/health",
+            "ingestionTime": 1764640556937
+        },
+        {
+            "timestamp": 1764640552645,
+            "message": "2025-12-02 01:55:52 - Securing GET /actuator/health",
+            "ingestionTime": 1764640556937
+        },
+        {
+            "timestamp": 1764640552646,
+            "message": "2025-12-02 01:55:52 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640556937
+        },
+        {
+            "timestamp": 1764640552646,
+            "message": "2025-12-02 01:55:52 - Secured GET /actuator/health",
+            "ingestionTime": 1764640556937
+        },
+        {
+            "timestamp": 1764640552678,
+            "message": "2025-12-02 01:55:52 - Securing GET /actuator/health",
+            "ingestionTime": 1764640556937
+        },
+        {
+            "timestamp": 1764640552678,
+            "message": "2025-12-02 01:55:52 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640556937
+        },
+        {
+            "timestamp": 1764640552678,
+            "message": "2025-12-02 01:55:52 - Secured GET /actuator/health",
+            "ingestionTime": 1764640556937
+        },
+        {
+            "timestamp": 1764640567339,
+            "message": "2025-12-02 01:56:07 - Securing HEAD /actuator/health",
+            "ingestionTime": 1764640571938
+        },
+        {
+            "timestamp": 1764640567340,
+            "message": "2025-12-02 01:56:07 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640571938
+        },
+        {
+            "timestamp": 1764640567340,
+            "message": "2025-12-02 01:56:07 - Secured HEAD /actuator/health",
+            "ingestionTime": 1764640571938
+        },
+        {
+            "timestamp": 1764640582543,
+            "message": "2025-12-02 01:56:22 - Securing GET /actuator/health",
+            "ingestionTime": 1764640586944
+        },
+        {
+            "timestamp": 1764640582543,
+            "message": "2025-12-02 01:56:22 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640586944
+        },
+        {
+            "timestamp": 1764640582543,
+            "message": "2025-12-02 01:56:22 - Secured GET /actuator/health",
+            "ingestionTime": 1764640586944
+        },
+        {
+            "timestamp": 1764640582646,
+            "message": "2025-12-02 01:56:22 - Securing GET /actuator/health",
+            "ingestionTime": 1764640586944
+        },
+        {
+            "timestamp": 1764640582646,
+            "message": "2025-12-02 01:56:22 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640586944
+        },
+        {
+            "timestamp": 1764640582647,
+            "message": "2025-12-02 01:56:22 - Secured GET /actuator/health",
+            "ingestionTime": 1764640586944
+        },
+        {
+            "timestamp": 1764640582704,
+            "message": "2025-12-02 01:56:22 - Securing GET /actuator/health",
+            "ingestionTime": 1764640586944
+        },
+        {
+            "timestamp": 1764640582705,
+            "message": "2025-12-02 01:56:22 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640586944
+        },
+        {
+            "timestamp": 1764640582705,
+            "message": "2025-12-02 01:56:22 - Secured GET /actuator/health",
+            "ingestionTime": 1764640586944
+        },
+        {
+            "timestamp": 1764640597341,
+            "message": "2025-12-02 01:56:37 - Securing HEAD /actuator/health",
+            "ingestionTime": 1764640601938
+        },
+        {
+            "timestamp": 1764640597342,
+            "message": "2025-12-02 01:56:37 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640601938
+        },
+        {
+            "timestamp": 1764640597342,
+            "message": "2025-12-02 01:56:37 - Secured HEAD /actuator/health",
+            "ingestionTime": 1764640601938
+        },
+        {
+            "timestamp": 1764640612544,
+            "message": "2025-12-02 01:56:52 - Securing GET /actuator/health",
+            "ingestionTime": 1764640616942
+        },
+        {
+            "timestamp": 1764640612546,
+            "message": "2025-12-02 01:56:52 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640616942
+        },
+        {
+            "timestamp": 1764640612546,
+            "message": "2025-12-02 01:56:52 - Secured GET /actuator/health",
+            "ingestionTime": 1764640616942
+        },
+        {
+            "timestamp": 1764640612677,
+            "message": "2025-12-02 01:56:52 - Securing GET /actuator/health",
+            "ingestionTime": 1764640616942
+        },
+        {
+            "timestamp": 1764640612678,
+            "message": "2025-12-02 01:56:52 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640616942
+        },
+        {
+            "timestamp": 1764640612678,
+            "message": "2025-12-02 01:56:52 - Secured GET /actuator/health",
+            "ingestionTime": 1764640616942
+        },
+        {
+            "timestamp": 1764640612707,
+            "message": "2025-12-02 01:56:52 - Securing GET /actuator/health",
+            "ingestionTime": 1764640616942
+        },
+        {
+            "timestamp": 1764640612708,
+            "message": "2025-12-02 01:56:52 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640616942
+        },
+        {
+            "timestamp": 1764640612708,
+            "message": "2025-12-02 01:56:52 - Secured GET /actuator/health",
+            "ingestionTime": 1764640616942
+        },
+        {
+            "timestamp": 1764640627356,
+            "message": "2025-12-02 01:57:07 - Securing HEAD /actuator/health",
+            "ingestionTime": 1764640631943
+        },
+        {
+            "timestamp": 1764640627357,
+            "message": "2025-12-02 01:57:07 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640631943
+        },
+        {
+            "timestamp": 1764640627357,
+            "message": "2025-12-02 01:57:07 - Secured HEAD /actuator/health",
+            "ingestionTime": 1764640631943
+        },
+        {
+            "timestamp": 1764640642576,
+            "message": "2025-12-02 01:57:22 - Securing GET /actuator/health",
+            "ingestionTime": 1764640646935
+        },
+        {
+            "timestamp": 1764640642578,
+            "message": "2025-12-02 01:57:22 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640646935
+        },
+        {
+            "timestamp": 1764640642578,
+            "message": "2025-12-02 01:57:22 - Secured GET /actuator/health",
+            "ingestionTime": 1764640646935
+        },
+        {
+            "timestamp": 1764640642678,
+            "message": "2025-12-02 01:57:22 - Securing GET /actuator/health",
+            "ingestionTime": 1764640646935
+        },
+        {
+            "timestamp": 1764640642678,
+            "message": "2025-12-02 01:57:22 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640646935
+        },
+        {
+            "timestamp": 1764640642679,
+            "message": "2025-12-02 01:57:22 - Secured GET /actuator/health",
+            "ingestionTime": 1764640646935
+        },
+        {
+            "timestamp": 1764640642720,
+            "message": "2025-12-02 01:57:22 - Securing GET /actuator/health",
+            "ingestionTime": 1764640646935
+        },
+        {
+            "timestamp": 1764640642721,
+            "message": "2025-12-02 01:57:22 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640646935
+        },
+        {
+            "timestamp": 1764640642721,
+            "message": "2025-12-02 01:57:22 - Secured GET /actuator/health",
+            "ingestionTime": 1764640646935
+        },
+        {
+            "timestamp": 1764640657337,
+            "message": "2025-12-02 01:57:37 - Securing HEAD /actuator/health",
+            "ingestionTime": 1764640661937
+        },
+        {
+            "timestamp": 1764640657338,
+            "message": "2025-12-02 01:57:37 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640661937
+        },
+        {
+            "timestamp": 1764640657338,
+            "message": "2025-12-02 01:57:37 - Secured HEAD /actuator/health",
+            "ingestionTime": 1764640661937
+        },
+        {
+            "timestamp": 1764640672606,
+            "message": "2025-12-02 01:57:52 - Securing GET /actuator/health",
+            "ingestionTime": 1764640676941
+        },
+        {
+            "timestamp": 1764640672606,
+            "message": "2025-12-02 01:57:52 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640676941
+        },
+        {
+            "timestamp": 1764640672607,
+            "message": "2025-12-02 01:57:52 - Secured GET /actuator/health",
+            "ingestionTime": 1764640676941
+        },
+        {
+            "timestamp": 1764640672708,
+            "message": "2025-12-02 01:57:52 - Securing GET /actuator/health",
+            "ingestionTime": 1764640676941
+        },
+        {
+            "timestamp": 1764640672708,
+            "message": "2025-12-02 01:57:52 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640676941
+        },
+        {
+            "timestamp": 1764640672709,
+            "message": "2025-12-02 01:57:52 - Secured GET /actuator/health",
+            "ingestionTime": 1764640676941
+        },
+        {
+            "timestamp": 1764640672751,
+            "message": "2025-12-02 01:57:52 - Securing GET /actuator/health",
+            "ingestionTime": 1764640676941
+        },
+        {
+            "timestamp": 1764640672751,
+            "message": "2025-12-02 01:57:52 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640676941
+        },
+        {
+            "timestamp": 1764640672751,
+            "message": "2025-12-02 01:57:52 - Secured GET /actuator/health",
+            "ingestionTime": 1764640676941
+        },
+        {
+            "timestamp": 1764640687338,
+            "message": "2025-12-02 01:58:07 - Securing HEAD /actuator/health",
+            "ingestionTime": 1764640691939
+        },
+        {
+            "timestamp": 1764640687339,
+            "message": "2025-12-02 01:58:07 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640691939
+        },
+        {
+            "timestamp": 1764640687341,
+            "message": "2025-12-02 01:58:07 - Secured HEAD /actuator/health",
+            "ingestionTime": 1764640691939
+        },
+        {
+            "timestamp": 1764640702637,
+            "message": "2025-12-02 01:58:22 - Securing GET /actuator/health",
+            "ingestionTime": 1764640706941
+        },
+        {
+            "timestamp": 1764640702637,
+            "message": "2025-12-02 01:58:22 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640706941
+        },
+        {
+            "timestamp": 1764640702638,
+            "message": "2025-12-02 01:58:22 - Secured GET /actuator/health",
+            "ingestionTime": 1764640706941
+        },
+        {
+            "timestamp": 1764640702712,
+            "message": "2025-12-02 01:58:22 - Securing GET /actuator/health",
+            "ingestionTime": 1764640706941
+        },
+        {
+            "timestamp": 1764640702712,
+            "message": "2025-12-02 01:58:22 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640706941
+        },
+        {
+            "timestamp": 1764640702712,
+            "message": "2025-12-02 01:58:22 - Secured GET /actuator/health",
+            "ingestionTime": 1764640706941
+        },
+        {
+            "timestamp": 1764640702762,
+            "message": "2025-12-02 01:58:22 - Securing GET /actuator/health",
+            "ingestionTime": 1764640706941
+        },
+        {
+            "timestamp": 1764640702763,
+            "message": "2025-12-02 01:58:22 - Set SecurityContextHolder to anonymous SecurityContext",
+            "ingestionTime": 1764640706941
+        },
+        {
+            "timestamp": 1764640702763,
+            "message": "2025-12-02 01:58:22 - Secured GET /actuator/health",
+            "ingestionTime": 1764640706941
+        }
+    ],
+    "nextForwardToken": "f/39352802679273676777589220420676181175318524763700527112/s",
+    "nextBackwardToken": "b/39352798516059059389899839013359718292060449520715825152/s"
+}

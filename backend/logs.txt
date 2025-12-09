@@ -1,0 +1,321 @@
+b/39352516614212267360969263926107674048687880174180564992/s	f/39352528236669341733975596605719649591361127882878943240/s
+EVENTS	1764627879150	Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts	1764627875162
+EVENTS	1764627879150	  .   ____          _            __ _ _	1764627877222
+EVENTS	1764627879150	 /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \	1764627877222
+EVENTS	1764627879150	( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \	1764627877222
+EVENTS	1764627879150	 \\/  ___)| |_)| | | | | || (_| |  ) ) ) )	1764627877222
+EVENTS	1764627879150	  '  |____| .__|_| |_|_| |_\__, | / / / /	1764627877222
+EVENTS	1764627879150	 =========|_|==============|___/=/_/_/_/	1764627877222
+EVENTS	1764627879150	 :: Spring Boot ::               (v3.2.12)	1764627877223
+EVENTS	1764627879150	2025-12-01 22:24:37 - Starting CampusMarketplaceApplication v1.0.0 using Java 17.0.17 with PID 1 (/app/app.jar started by spring in /app)	1764627877556
+EVENTS	1764627879150	2025-12-01 22:24:37 - Running with Spring Boot v3.2.12, Spring v6.1.15	1764627877557
+EVENTS	1764627879150	2025-12-01 22:24:37 - The following 1 profile is active: "prod"	1764627877557
+EVENTS	1764627884090	2025-12-01 22:24:41 - Multiple Spring Data modules found, entering strict repository configuration mode	1764627881328
+EVENTS	1764627884090	2025-12-01 22:24:41 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.	1764627881329
+EVENTS	1764627884090	2025-12-01 22:24:41 - Finished Spring Data repository scanning in 524 ms. Found 10 JPA repository interfaces.	1764627881864
+EVENTS	1764627884090	2025-12-01 22:24:43 - Multiple Spring Data modules found, entering strict repository configuration mode	1764627883153
+EVENTS	1764627884090	2025-12-01 22:24:43 - Bootstrapping Spring Data Redis repositories in DEFAULT mode.	1764627883154
+EVENTS	1764627884090	2025-12-01 22:24:43 - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.campusmarketplace.domain.repository.UserRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository	1764627883239
+EVENTS	1764627884090	2025-12-01 22:24:43 - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.campusmarketplace.domain.repository.CourseRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository	1764627883239
+EVENTS	1764627884090	2025-12-01 22:24:43 - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.campusmarketplace.domain.repository.ReportRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository	1764627883240
+EVENTS	1764627884090	2025-12-01 22:24:43 - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.campusmarketplace.domain.repository.ChatMessageRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository	1764627883240
+EVENTS	1764627884090	2025-12-01 22:24:43 - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.campusmarketplace.domain.repository.ListingRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository	1764627883241
+EVENTS	1764627884090	2025-12-01 22:24:43 - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.campusmarketplace.domain.repository.CategoryRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository	1764627883241
+EVENTS	1764627884090	2025-12-01 22:24:43 - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.campusmarketplace.domain.repository.NotificationRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository	1764627883241
+EVENTS	1764627884090	2025-12-01 22:24:43 - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.campusmarketplace.domain.repository.ChatConversationRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository	1764627883243
+EVENTS	1764627884090	2025-12-01 22:24:43 - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.campusmarketplace.domain.repository.TenantRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository	1764627883243
+EVENTS	1764627884090	2025-12-01 22:24:43 - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.campusmarketplace.domain.repository.FavoriteRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository	1764627883244
+EVENTS	1764627884090	2025-12-01 22:24:43 - Finished Spring Data repository scanning in 27 ms. Found 0 Redis repository interfaces.	1764627883244
+EVENTS	1764627889089	2025-12-01 22:24:45 - Tomcat initialized with port 8080 (http)	1764627885827
+EVENTS	1764627889089	2025-12-01 22:24:45 - Starting service [Tomcat]	1764627885851
+EVENTS	1764627889089	2025-12-01 22:24:45 - Starting Servlet engine: [Apache Tomcat/10.1.33]	1764627885851
+EVENTS	1764627889089	2025-12-01 22:24:46 - Initializing Spring embedded WebApplicationContext	1764627886032
+EVENTS	1764627889089	2025-12-01 22:24:46 - Root WebApplicationContext: initialization completed in 8191 ms	1764627886035
+EVENTS	1764627889089	Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts	1764627886039
+EVENTS	1764627889089	2025-12-01 22:24:46 - Filter 'jwtAuthenticationFilter' configured for use	1764627886551
+EVENTS	1764627889089	2025-12-01 22:24:47 - HikariPool-1 - Starting...	1764627887447
+EVENTS	1764627889089	2025-12-01 22:24:48 - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@e04b8a0	1764627888237
+EVENTS	1764627889089	2025-12-01 22:24:48 - HikariPool-1 - Start completed.	1764627888238
+EVENTS	1764627889089	2025-12-01 22:24:48 - Routing to data source for tenant: null	1764627888314
+EVENTS	1764627889089	2025-12-01 22:24:48 - Flyway Community Edition 9.22.3 by Redgate	1764627888563
+EVENTS	1764627889089	2025-12-01 22:24:48 - See release notes here: https://rd.gt/416ObMi	1764627888563
+EVENTS	1764627889089	2025-12-01 22:24:48 - 	1764627888563
+EVENTS	1764627889089	2025-12-01 22:24:48 - Routing to data source for tenant: null	1764627888623
+EVENTS	1764627889089	2025-12-01 22:24:48 - Database: jdbc:postgresql://campus-marketplace-postgres.c6dw0mo8uz0z.us-east-1.rds.amazonaws.com:5432/campus_marketplace_master (PostgreSQL 16.3)	1764627888630
+EVENTS	1764627889089	2025-12-01 22:24:48 - Flyway upgrade recommended: PostgreSQL 16.3 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.	1764627888721
+EVENTS	1764627889089	2025-12-01 22:24:48 - Successfully validated 1 migration (execution time 00:00.118s)	1764627888862
+EVENTS	1764627889089	2025-12-01 22:24:48 - Routing to data source for tenant: null	1764627888920
+EVENTS	1764627889089	2025-12-01 22:24:48 - Current version of schema "public": 1	1764627888937
+EVENTS	1764627889089	2025-12-01 22:24:48 - Schema "public" is up to date. No migration necessary.	1764627888948
+EVENTS	1764627894089	2025-12-01 22:24:49 - Routing to data source for tenant: null	1764627889337
+EVENTS	1764627894089	2025-12-01 22:24:49 - Routing to data source for tenant: null	1764627889338
+EVENTS	1764627894089	2025-12-01 22:24:49 - HHH000204: Processing PersistenceUnitInfo [name: default]	1764627889444
+EVENTS	1764627894089	2025-12-01 22:24:49 - HHH000412: Hibernate ORM core version 6.4.10.Final	1764627889618
+EVENTS	1764627894089	2025-12-01 22:24:49 - HHH000026: Second-level cache disabled	1764627889660
+EVENTS	1764627894089	2025-12-01 22:24:50 - No LoadTimeWeaver setup: ignoring JPA class transformer	1764627890229
+EVENTS	1764627894089	2025-12-01 22:24:50 - Routing to data source for tenant: null	1764627890262
+EVENTS	1764627894089	2025-12-01 22:24:50 - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)	1764627890338
+EVENTS	1764627894089	2025-12-01 22:24:53 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)	1764627893637
+EVENTS	1764627894089	2025-12-01 22:24:53 - Initialized JPA EntityManagerFactory for persistence unit 'default'	1764627893640
+EVENTS	1764627899094	2025-12-01 22:24:54 - Hibernate is in classpath; If applicable, HQL parser will be used.	1764627894430
+EVENTS	1764627904271	2025-12-01 22:25:02 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning	1764627902928
+EVENTS	1764627904271	2025-12-01 22:25:03 - 	1764627903045
+EVENTS	1764627904271	Using generated security password: 3c621063-e1db-4888-a340-e509d06175dd	1764627903045
+EVENTS	1764627904271	This generated password is for development use only. Your security configuration must be updated before running your application in production.	1764627903045
+EVENTS	1764627909099	2025-12-01 22:25:04 - Exposing 3 endpoint(s) beneath base path '/actuator'	1764627904546
+EVENTS	1764627909099	2025-12-01 22:25:04 - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@377425d5, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@65b7db7b, org.springframework.security.web.context.SecurityContextHolderFilter@3608185d, org.springframework.security.web.header.HeaderWriterFilter@1678d68c, org.springframework.web.filter.CorsFilter@b9573bd, org.springframework.security.web.authentication.logout.LogoutFilter@2d0b946d, com.campusmarketplace.infrastructure.security.JwtAuthenticationFilter@6ae42248, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@8b3c5a0, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@34e422c6, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@128bd0f0, org.springframework.security.web.session.SessionManagementFilter@2c6eb29b, org.springframework.security.web.access.ExceptionTranslationFilter@15013c85, org.springframework.security.web.access.intercept.AuthorizationFilter@183db2e8]	1764627904940
+EVENTS	1764627909099	2025-12-01 22:25:07 - Routing to data source for tenant: null	1764627907331
+EVENTS	1764627909099	2025-12-01 22:25:07 - Routing to data source for tenant: null	1764627907332
+EVENTS	1764627909099	2025-12-01 22:25:07 - Routing to data source for tenant: null	1764627907339
+EVENTS	1764627909099	2025-12-01 22:25:07 - Routing to data source for tenant: null	1764627907339
+EVENTS	1764627909099	2025-12-01 22:25:07 - Tomcat started on port 8080 (http) with context path '/api'	1764627907421
+EVENTS	1764627909099	2025-12-01 22:25:07 - Started CampusMarketplaceApplication in 31.528 seconds (process running for 33.273)	1764627907443
+EVENTS	1764627909099	2025-12-01 22:25:07 - Running Flyway migrations on master database	1764627907531
+EVENTS	1764627909099	2025-12-01 22:25:07 - Routing to data source for tenant: null	1764627907531
+EVENTS	1764627909099	2025-12-01 22:25:07 - Routing to data source for tenant: null	1764627907543
+EVENTS	1764627909099	2025-12-01 22:25:07 - Database: jdbc:postgresql://campus-marketplace-postgres.c6dw0mo8uz0z.us-east-1.rds.amazonaws.com:5432/campus_marketplace_master (PostgreSQL 16.3)	1764627907546
+EVENTS	1764627909099	2025-12-01 22:25:07 - Flyway upgrade recommended: PostgreSQL 16.3 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.	1764627907553
+EVENTS	1764627909099	2025-12-01 22:25:07 - Successfully validated 1 migration (execution time 00:00.005s)	1764627907561
+EVENTS	1764627909099	2025-12-01 22:25:07 - Routing to data source for tenant: null	1764627907565
+EVENTS	1764627909099	2025-12-01 22:25:07 - Current version of schema "public": 1	1764627907618
+EVENTS	1764627909099	2025-12-01 22:25:07 - Schema "public" is up to date. No migration necessary.	1764627907620
+EVENTS	1764627909099	2025-12-01 22:25:07 - Master database migration completed successfully	1764627907625
+EVENTS	1764627919106	2025-12-01 22:25:15 - Initializing Spring DispatcherServlet 'dispatcherServlet'	1764627915936
+EVENTS	1764627919106	2025-12-01 22:25:15 - Initializing Servlet 'dispatcherServlet'	1764627915937
+EVENTS	1764627919106	2025-12-01 22:25:15 - Completed initialization in 4 ms	1764627915942
+EVENTS	1764627919106	2025-12-01 22:25:16 - Securing GET /actuator/health	1764627916022
+EVENTS	1764627919106	2025-12-01 22:25:16 - Set SecurityContextHolder to anonymous SecurityContext	1764627916038
+EVENTS	1764627919106	2025-12-01 22:25:16 - Secured GET /actuator/health	1764627916045
+EVENTS	1764627919106	2025-12-01 22:25:16 - Securing GET /actuator/health	1764627916145
+EVENTS	1764627919106	2025-12-01 22:25:16 - Set SecurityContextHolder to anonymous SecurityContext	1764627916146
+EVENTS	1764627919106	2025-12-01 22:25:16 - Secured GET /actuator/health	1764627916150
+EVENTS	1764627919106	2025-12-01 22:25:16 - Securing GET /actuator/health	1764627916214
+EVENTS	1764627919106	2025-12-01 22:25:16 - Set SecurityContextHolder to anonymous SecurityContext	1764627916216
+EVENTS	1764627919106	2025-12-01 22:25:16 - Secured GET /actuator/health	1764627916217
+EVENTS	1764627939118	2025-12-01 22:25:34 - Securing HEAD /actuator/health	1764627934309
+EVENTS	1764627939118	2025-12-01 22:25:34 - Set SecurityContextHolder to anonymous SecurityContext	1764627934315
+EVENTS	1764627939118	2025-12-01 22:25:34 - Secured HEAD /actuator/health	1764627934317
+EVENTS	1764627949103	2025-12-01 22:25:45 - Securing GET /actuator/health	1764627945873
+EVENTS	1764627949103	2025-12-01 22:25:45 - Set SecurityContextHolder to anonymous SecurityContext	1764627945873
+EVENTS	1764627949103	2025-12-01 22:25:45 - Secured GET /actuator/health	1764627945874
+EVENTS	1764627949103	2025-12-01 22:25:46 - Securing GET /actuator/health	1764627946156
+EVENTS	1764627949103	2025-12-01 22:25:46 - Set SecurityContextHolder to anonymous SecurityContext	1764627946157
+EVENTS	1764627949103	2025-12-01 22:25:46 - Secured GET /actuator/health	1764627946158
+EVENTS	1764627949103	2025-12-01 22:25:46 - Securing GET /actuator/health	1764627946182
+EVENTS	1764627949103	2025-12-01 22:25:46 - Set SecurityContextHolder to anonymous SecurityContext	1764627946183
+EVENTS	1764627949103	2025-12-01 22:25:46 - Secured GET /actuator/health	1764627946183
+EVENTS	1764627969104	2025-12-01 22:26:04 - Securing HEAD /actuator/health	1764627964307
+EVENTS	1764627969104	2025-12-01 22:26:04 - Set SecurityContextHolder to anonymous SecurityContext	1764627964308
+EVENTS	1764627969104	2025-12-01 22:26:04 - Secured HEAD /actuator/health	1764627964309
+EVENTS	1764627979109	2025-12-01 22:26:15 - Securing GET /actuator/health	1764627975884
+EVENTS	1764627979109	2025-12-01 22:26:15 - Set SecurityContextHolder to anonymous SecurityContext	1764627975885
+EVENTS	1764627979109	2025-12-01 22:26:15 - Secured GET /actuator/health	1764627975886
+EVENTS	1764627979109	2025-12-01 22:26:16 - Securing GET /actuator/health	1764627976162
+EVENTS	1764627979109	2025-12-01 22:26:16 - Set SecurityContextHolder to anonymous SecurityContext	1764627976163
+EVENTS	1764627979109	2025-12-01 22:26:16 - Secured GET /actuator/health	1764627976163
+EVENTS	1764627979109	2025-12-01 22:26:16 - Securing GET /actuator/health	1764627976194
+EVENTS	1764627979109	2025-12-01 22:26:16 - Set SecurityContextHolder to anonymous SecurityContext	1764627976194
+EVENTS	1764627979109	2025-12-01 22:26:16 - Secured GET /actuator/health	1764627976195
+EVENTS	1764627999106	2025-12-01 22:26:34 - Securing HEAD /actuator/health	1764627994304
+EVENTS	1764627999106	2025-12-01 22:26:34 - Set SecurityContextHolder to anonymous SecurityContext	1764627994305
+EVENTS	1764627999106	2025-12-01 22:26:34 - Secured HEAD /actuator/health	1764627994305
+EVENTS	1764627999106	2025-12-01 22:26:35 - Securing GET /tenants/sjsu	1764627995467
+EVENTS	1764627999106	2025-12-01 22:26:35 - Set SecurityContextHolder to anonymous SecurityContext	1764627995468
+EVENTS	1764627999106	2025-12-01 22:26:35 - Secured GET /tenants/sjsu	1764627995469
+EVENTS	1764627999106	2025-12-01 22:26:35 - AWS infrastructure host without tenant header, using default: default	1764627995470
+EVENTS	1764627999106	2025-12-01 22:26:35 - Routing to data source for tenant: null	1764627995632
+EVENTS	1764627999106	2025-12-01 22:26:35 - Invalid or missing tenant ID: default	1764627995645
+EVENTS	1764627999106	2025-12-01 22:26:35 - AWS infrastructure host without tenant header, using default: default	1764627995645
+EVENTS	1764627999106	2025-12-01 22:26:35 - Fetching tenant: sjsu	1764627995713
+EVENTS	1764627999106	2025-12-01 22:26:35 - Routing to data source for tenant: default	1764627995717
+EVENTS	1764627999106	2025-12-01 22:26:35 - Tenant not found: sjsu	1764627995740
+EVENTS	1764627999106	2025-12-01 22:26:35 - Cleared tenant context	1764627995754
+EVENTS	1764628009106	2025-12-01 22:26:45 - Securing GET /actuator/health	1764628005890
+EVENTS	1764628009106	2025-12-01 22:26:45 - Set SecurityContextHolder to anonymous SecurityContext	1764628005891
+EVENTS	1764628009106	2025-12-01 22:26:45 - Secured GET /actuator/health	1764628005891
+EVENTS	1764628009106	2025-12-01 22:26:46 - Securing GET /actuator/health	1764628006173
+EVENTS	1764628009106	2025-12-01 22:26:46 - Set SecurityContextHolder to anonymous SecurityContext	1764628006174
+EVENTS	1764628009106	2025-12-01 22:26:46 - Secured GET /actuator/health	1764628006175
+EVENTS	1764628009106	2025-12-01 22:26:46 - Securing GET /actuator/health	1764628006205
+EVENTS	1764628009106	2025-12-01 22:26:46 - Set SecurityContextHolder to anonymous SecurityContext	1764628006206
+EVENTS	1764628009106	2025-12-01 22:26:46 - Secured GET /actuator/health	1764628006207
+EVENTS	1764628029109	2025-12-01 22:27:04 - Securing HEAD /actuator/health	1764628024307
+EVENTS	1764628029109	2025-12-01 22:27:04 - Set SecurityContextHolder to anonymous SecurityContext	1764628024308
+EVENTS	1764628029109	2025-12-01 22:27:04 - Secured HEAD /actuator/health	1764628024309
+EVENTS	1764628039103	2025-12-01 22:27:15 - Securing GET /actuator/health	1764628035902
+EVENTS	1764628039103	2025-12-01 22:27:15 - Set SecurityContextHolder to anonymous SecurityContext	1764628035903
+EVENTS	1764628039103	2025-12-01 22:27:15 - Secured GET /actuator/health	1764628035904
+EVENTS	1764628039103	2025-12-01 22:27:16 - Securing GET /actuator/health	1764628036185
+EVENTS	1764628039103	2025-12-01 22:27:16 - Set SecurityContextHolder to anonymous SecurityContext	1764628036186
+EVENTS	1764628039103	2025-12-01 22:27:16 - Secured GET /actuator/health	1764628036186
+EVENTS	1764628039103	2025-12-01 22:27:16 - Securing GET /actuator/health	1764628036217
+EVENTS	1764628039103	2025-12-01 22:27:16 - Set SecurityContextHolder to anonymous SecurityContext	1764628036218
+EVENTS	1764628039103	2025-12-01 22:27:16 - Secured GET /actuator/health	1764628036219
+EVENTS	1764628059107	2025-12-01 22:27:34 - Securing HEAD /actuator/health	1764628054306
+EVENTS	1764628059107	2025-12-01 22:27:34 - Set SecurityContextHolder to anonymous SecurityContext	1764628054308
+EVENTS	1764628059107	2025-12-01 22:27:34 - Secured HEAD /actuator/health	1764628054309
+EVENTS	1764628069105	2025-12-01 22:27:45 - Securing GET /actuator/health	1764628065907
+EVENTS	1764628069105	2025-12-01 22:27:45 - Set SecurityContextHolder to anonymous SecurityContext	1764628065907
+EVENTS	1764628069105	2025-12-01 22:27:45 - Secured GET /actuator/health	1764628065908
+EVENTS	1764628069105	2025-12-01 22:27:46 - Securing GET /actuator/health	1764628066196
+EVENTS	1764628069105	2025-12-01 22:27:46 - Set SecurityContextHolder to anonymous SecurityContext	1764628066197
+EVENTS	1764628069105	2025-12-01 22:27:46 - Secured GET /actuator/health	1764628066197
+EVENTS	1764628069105	2025-12-01 22:27:46 - Securing GET /actuator/health	1764628066230
+EVENTS	1764628069105	2025-12-01 22:27:46 - Set SecurityContextHolder to anonymous SecurityContext	1764628066230
+EVENTS	1764628069105	2025-12-01 22:27:46 - Secured GET /actuator/health	1764628066231
+EVENTS	1764628089104	2025-12-01 22:28:04 - Securing HEAD /actuator/health	1764628084310
+EVENTS	1764628089104	2025-12-01 22:28:04 - Set SecurityContextHolder to anonymous SecurityContext	1764628084312
+EVENTS	1764628089104	2025-12-01 22:28:04 - Secured HEAD /actuator/health	1764628084313
+EVENTS	1764628099103	2025-12-01 22:28:15 - Securing GET /actuator/health	1764628095918
+EVENTS	1764628099103	2025-12-01 22:28:15 - Set SecurityContextHolder to anonymous SecurityContext	1764628095919
+EVENTS	1764628099103	2025-12-01 22:28:15 - Secured GET /actuator/health	1764628095919
+EVENTS	1764628099103	2025-12-01 22:28:16 - Securing GET /actuator/health	1764628096198
+EVENTS	1764628099103	2025-12-01 22:28:16 - Set SecurityContextHolder to anonymous SecurityContext	1764628096198
+EVENTS	1764628099103	2025-12-01 22:28:16 - Secured GET /actuator/health	1764628096199
+EVENTS	1764628099103	2025-12-01 22:28:16 - Securing GET /actuator/health	1764628096241
+EVENTS	1764628099103	2025-12-01 22:28:16 - Set SecurityContextHolder to anonymous SecurityContext	1764628096242
+EVENTS	1764628099103	2025-12-01 22:28:16 - Secured GET /actuator/health	1764628096242
+EVENTS	1764628119104	2025-12-01 22:28:34 - Securing HEAD /actuator/health	1764628114306
+EVENTS	1764628119104	2025-12-01 22:28:34 - Set SecurityContextHolder to anonymous SecurityContext	1764628114310
+EVENTS	1764628119104	2025-12-01 22:28:34 - Secured HEAD /actuator/health	1764628114311
+EVENTS	1764628129105	2025-12-01 22:28:45 - Securing GET /actuator/health	1764628125926
+EVENTS	1764628129105	2025-12-01 22:28:45 - Set SecurityContextHolder to anonymous SecurityContext	1764628125927
+EVENTS	1764628129105	2025-12-01 22:28:45 - Secured GET /actuator/health	1764628125927
+EVENTS	1764628129105	2025-12-01 22:28:46 - Securing GET /actuator/health	1764628126209
+EVENTS	1764628129105	2025-12-01 22:28:46 - Set SecurityContextHolder to anonymous SecurityContext	1764628126210
+EVENTS	1764628129105	2025-12-01 22:28:46 - Secured GET /actuator/health	1764628126211
+EVENTS	1764628129105	2025-12-01 22:28:46 - Securing GET /actuator/health	1764628126253
+EVENTS	1764628129105	2025-12-01 22:28:46 - Set SecurityContextHolder to anonymous SecurityContext	1764628126253
+EVENTS	1764628129105	2025-12-01 22:28:46 - Secured GET /actuator/health	1764628126254
+EVENTS	1764628149110	2025-12-01 22:29:04 - Securing HEAD /actuator/health	1764628144309
+EVENTS	1764628149110	2025-12-01 22:29:04 - Set SecurityContextHolder to anonymous SecurityContext	1764628144310
+EVENTS	1764628149110	2025-12-01 22:29:04 - Secured HEAD /actuator/health	1764628144311
+EVENTS	1764628159106	2025-12-01 22:29:15 - Securing GET /actuator/health	1764628155938
+EVENTS	1764628159106	2025-12-01 22:29:15 - Set SecurityContextHolder to anonymous SecurityContext	1764628155939
+EVENTS	1764628159106	2025-12-01 22:29:15 - Secured GET /actuator/health	1764628155939
+EVENTS	1764628159106	2025-12-01 22:29:16 - Securing GET /actuator/health	1764628156216
+EVENTS	1764628159106	2025-12-01 22:29:16 - Set SecurityContextHolder to anonymous SecurityContext	1764628156216
+EVENTS	1764628159106	2025-12-01 22:29:16 - Secured GET /actuator/health	1764628156217
+EVENTS	1764628159106	2025-12-01 22:29:16 - Securing GET /actuator/health	1764628156256
+EVENTS	1764628159106	2025-12-01 22:29:16 - Set SecurityContextHolder to anonymous SecurityContext	1764628156257
+EVENTS	1764628159106	2025-12-01 22:29:16 - Secured GET /actuator/health	1764628156258
+EVENTS	1764628179106	2025-12-01 22:29:34 - Securing HEAD /actuator/health	1764628174306
+EVENTS	1764628179106	2025-12-01 22:29:34 - Set SecurityContextHolder to anonymous SecurityContext	1764628174307
+EVENTS	1764628179106	2025-12-01 22:29:34 - Secured HEAD /actuator/health	1764628174307
+EVENTS	1764628189105	2025-12-01 22:29:45 - Securing GET /actuator/health	1764628185946
+EVENTS	1764628189105	2025-12-01 22:29:45 - Set SecurityContextHolder to anonymous SecurityContext	1764628185947
+EVENTS	1764628189105	2025-12-01 22:29:45 - Secured GET /actuator/health	1764628185948
+EVENTS	1764628189105	2025-12-01 22:29:46 - Securing GET /actuator/health	1764628186224
+EVENTS	1764628189105	2025-12-01 22:29:46 - Set SecurityContextHolder to anonymous SecurityContext	1764628186225
+EVENTS	1764628189105	2025-12-01 22:29:46 - Secured GET /actuator/health	1764628186225
+EVENTS	1764628189105	2025-12-01 22:29:46 - Securing GET /actuator/health	1764628186258
+EVENTS	1764628189105	2025-12-01 22:29:46 - Set SecurityContextHolder to anonymous SecurityContext	1764628186258
+EVENTS	1764628189105	2025-12-01 22:29:46 - Secured GET /actuator/health	1764628186259
+EVENTS	1764628209110	2025-12-01 22:30:04 - Securing HEAD /actuator/health	1764628204344
+EVENTS	1764628209110	2025-12-01 22:30:04 - Set SecurityContextHolder to anonymous SecurityContext	1764628204345
+EVENTS	1764628209110	2025-12-01 22:30:04 - Secured HEAD /actuator/health	1764628204346
+EVENTS	1764628219103	2025-12-01 22:30:15 - Securing GET /actuator/health	1764628215957
+EVENTS	1764628219103	2025-12-01 22:30:15 - Set SecurityContextHolder to anonymous SecurityContext	1764628215958
+EVENTS	1764628219103	2025-12-01 22:30:15 - Secured GET /actuator/health	1764628215959
+EVENTS	1764628219103	2025-12-01 22:30:16 - Securing GET /actuator/health	1764628216237
+EVENTS	1764628219103	2025-12-01 22:30:16 - Set SecurityContextHolder to anonymous SecurityContext	1764628216237
+EVENTS	1764628219103	2025-12-01 22:30:16 - Secured GET /actuator/health	1764628216238
+EVENTS	1764628219103	2025-12-01 22:30:16 - Securing GET /actuator/health	1764628216269
+EVENTS	1764628219103	2025-12-01 22:30:16 - Set SecurityContextHolder to anonymous SecurityContext	1764628216270
+EVENTS	1764628219103	2025-12-01 22:30:16 - Secured GET /actuator/health	1764628216270
+EVENTS	1764628239111	2025-12-01 22:30:34 - Securing HEAD /actuator/health	1764628234307
+EVENTS	1764628239111	2025-12-01 22:30:34 - Set SecurityContextHolder to anonymous SecurityContext	1764628234308
+EVENTS	1764628239111	2025-12-01 22:30:34 - Secured HEAD /actuator/health	1764628234316
+EVENTS	1764628249102	2025-12-01 22:30:45 - Securing GET /actuator/health	1764628245969
+EVENTS	1764628249102	2025-12-01 22:30:45 - Set SecurityContextHolder to anonymous SecurityContext	1764628245969
+EVENTS	1764628249102	2025-12-01 22:30:45 - Secured GET /actuator/health	1764628245970
+EVENTS	1764628249102	2025-12-01 22:30:46 - Securing GET /actuator/health	1764628246244
+EVENTS	1764628249102	2025-12-01 22:30:46 - Set SecurityContextHolder to anonymous SecurityContext	1764628246245
+EVENTS	1764628249102	2025-12-01 22:30:46 - Secured GET /actuator/health	1764628246245
+EVENTS	1764628249102	2025-12-01 22:30:46 - Securing GET /actuator/health	1764628246277
+EVENTS	1764628249102	2025-12-01 22:30:46 - Set SecurityContextHolder to anonymous SecurityContext	1764628246278
+EVENTS	1764628249102	2025-12-01 22:30:46 - Secured GET /actuator/health	1764628246278
+EVENTS	1764628269145	2025-12-01 22:31:04 - Securing HEAD /actuator/health	1764628264312
+EVENTS	1764628269145	2025-12-01 22:31:04 - Set SecurityContextHolder to anonymous SecurityContext	1764628264313
+EVENTS	1764628269145	2025-12-01 22:31:04 - Secured HEAD /actuator/health	1764628264315
+EVENTS	1764628279108	2025-12-01 22:31:15 - Securing GET /actuator/health	1764628275980
+EVENTS	1764628279108	2025-12-01 22:31:15 - Set SecurityContextHolder to anonymous SecurityContext	1764628275981
+EVENTS	1764628279108	2025-12-01 22:31:15 - Secured GET /actuator/health	1764628275981
+EVENTS	1764628279108	2025-12-01 22:31:16 - Securing GET /actuator/health	1764628276256
+EVENTS	1764628279108	2025-12-01 22:31:16 - Set SecurityContextHolder to anonymous SecurityContext	1764628276256
+EVENTS	1764628279108	2025-12-01 22:31:16 - Secured GET /actuator/health	1764628276257
+EVENTS	1764628279108	2025-12-01 22:31:16 - Securing GET /actuator/health	1764628276288
+EVENTS	1764628279108	2025-12-01 22:31:16 - Set SecurityContextHolder to anonymous SecurityContext	1764628276289
+EVENTS	1764628279108	2025-12-01 22:31:16 - Secured GET /actuator/health	1764628276289
+EVENTS	1764628299109	2025-12-01 22:31:34 - Securing HEAD /actuator/health	1764628294314
+EVENTS	1764628299109	2025-12-01 22:31:34 - Set SecurityContextHolder to anonymous SecurityContext	1764628294315
+EVENTS	1764628299109	2025-12-01 22:31:34 - Secured HEAD /actuator/health	1764628294315
+EVENTS	1764628304089	2025-12-01 22:31:40 - Securing GET /tenants/sjsu	1764628300873
+EVENTS	1764628304089	2025-12-01 22:31:40 - Set SecurityContextHolder to anonymous SecurityContext	1764628300873
+EVENTS	1764628304089	2025-12-01 22:31:40 - Secured GET /tenants/sjsu	1764628300874
+EVENTS	1764628304089	2025-12-01 22:31:40 - AWS infrastructure host without tenant header, using default: default	1764628300875
+EVENTS	1764628304089	2025-12-01 22:31:40 - Routing to data source for tenant: null	1764628300877
+EVENTS	1764628304089	2025-12-01 22:31:40 - Invalid or missing tenant ID: default	1764628300879
+EVENTS	1764628304089	2025-12-01 22:31:40 - AWS infrastructure host without tenant header, using default: default	1764628300879
+EVENTS	1764628304089	2025-12-01 22:31:40 - Fetching tenant: sjsu	1764628300880
+EVENTS	1764628304089	2025-12-01 22:31:40 - Routing to data source for tenant: default	1764628300880
+EVENTS	1764628304089	2025-12-01 22:31:40 - Tenant found: sjsu	1764628300925
+EVENTS	1764628304089	2025-12-01 22:31:40 - Cleared tenant context	1764628300931
+EVENTS	1764628309093	2025-12-01 22:31:45 - Securing GET /actuator/health	1764628305993
+EVENTS	1764628309093	2025-12-01 22:31:45 - Set SecurityContextHolder to anonymous SecurityContext	1764628305994
+EVENTS	1764628309093	2025-12-01 22:31:45 - Secured GET /actuator/health	1764628305994
+EVENTS	1764628309093	2025-12-01 22:31:46 - Securing GET /actuator/health	1764628306268
+EVENTS	1764628309093	2025-12-01 22:31:46 - Set SecurityContextHolder to anonymous SecurityContext	1764628306269
+EVENTS	1764628309093	2025-12-01 22:31:46 - Secured GET /actuator/health	1764628306269
+EVENTS	1764628309093	2025-12-01 22:31:46 - Securing GET /actuator/health	1764628306300
+EVENTS	1764628309093	2025-12-01 22:31:46 - Set SecurityContextHolder to anonymous SecurityContext	1764628306300
+EVENTS	1764628309093	2025-12-01 22:31:46 - Secured GET /actuator/health	1764628306301
+EVENTS	1764628314089	2025-12-01 22:31:51 - Securing POST /auth/register	1764628311815
+EVENTS	1764628314089	2025-12-01 22:31:51 - Set SecurityContextHolder to anonymous SecurityContext	1764628311815
+EVENTS	1764628314089	2025-12-01 22:31:51 - Secured POST /auth/register	1764628311816
+EVENTS	1764628314089	2025-12-01 22:31:51 - Resolved tenant from X-Tenant-ID header: sjsu	1764628311816
+EVENTS	1764628314089	2025-12-01 22:31:51 - Routing to data source for tenant: null	1764628311818
+EVENTS	1764628314089	2025-12-01 22:31:51 - Set tenant context: sjsu	1764628311821
+EVENTS	1764628314089	2025-12-01 22:31:51 - HikariPool-2 - Starting...	1764628311822
+EVENTS	1764628314089	2025-12-01 22:31:51 - HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@23ea5650	1764628311941
+EVENTS	1764628314089	2025-12-01 22:31:51 - HikariPool-2 - Start completed.	1764628311941
+EVENTS	1764628314089	2025-12-01 22:31:51 - Added data source for tenant: sjsu	1764628311942
+EVENTS	1764628314089	2025-12-01 22:31:51 - Created and registered data source for tenant: sjsu	1764628311942
+EVENTS	1764628314089	2025-12-01 22:31:52 - Validation error: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.campusmarketplace.application.dto.AuthResponse> com.campusmarketplace.presentation.controller.AuthController.register(com.campusmarketplace.application.dto.RegisterRequest) with 3 errors: [Field error in object 'registerRequest' on field 'lastName': rejected value [null]; codes [NotBlank.registerRequest.lastName,NotBlank.lastName,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.lastName,lastName]; arguments []; default message [lastName]]; default message [Last name is required]] [Field error in object 'registerRequest' on field 'password': rejected value [Password123!]; codes [Pattern.registerRequest.password,Pattern.password,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.password,password]; arguments []; default message [password],[Ljakarta.validation.constraints.Pattern$Flag;@36f0cd2,^(?=.*[0-9])(?=.*[a-z])(?=.*[A-Z])(?=.*[@#$%^&+=]).*$]; default message [Password must contain at least one digit, one lowercase, one uppercase, and one special character]] [Field error in object 'registerRequest' on field 'firstName': rejected value [null]; codes [NotBlank.registerRequest.firstName,NotBlank.firstName,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.firstName,firstName]; arguments []; default message [firstName]]; default message [First name is required]] 	1764628312257
+EVENTS	1764628314089	2025-12-01 22:31:52 - Cleared tenant context	1764628312314
+EVENTS	1764628329101	2025-12-01 22:32:04 - Securing HEAD /actuator/health	1764628324323
+EVENTS	1764628329101	2025-12-01 22:32:04 - Set SecurityContextHolder to anonymous SecurityContext	1764628324324
+EVENTS	1764628329101	2025-12-01 22:32:04 - Secured HEAD /actuator/health	1764628324324
+EVENTS	1764628339105	2025-12-01 22:32:16 - Securing GET /actuator/health	1764628336000
+EVENTS	1764628339105	2025-12-01 22:32:16 - Set SecurityContextHolder to anonymous SecurityContext	1764628336001
+EVENTS	1764628339105	2025-12-01 22:32:16 - Secured GET /actuator/health	1764628336001
+EVENTS	1764628339105	2025-12-01 22:32:16 - Securing GET /actuator/health	1764628336279
+EVENTS	1764628339105	2025-12-01 22:32:16 - Set SecurityContextHolder to anonymous SecurityContext	1764628336280
+EVENTS	1764628339105	2025-12-01 22:32:16 - Secured GET /actuator/health	1764628336280
+EVENTS	1764628339105	2025-12-01 22:32:16 - Securing GET /actuator/health	1764628336306
+EVENTS	1764628339105	2025-12-01 22:32:16 - Set SecurityContextHolder to anonymous SecurityContext	1764628336307
+EVENTS	1764628339105	2025-12-01 22:32:16 - Secured GET /actuator/health	1764628336307
+EVENTS	1764628359108	2025-12-01 22:32:34 - Securing HEAD /actuator/health	1764628354307
+EVENTS	1764628359108	2025-12-01 22:32:34 - Set SecurityContextHolder to anonymous SecurityContext	1764628354308
+EVENTS	1764628359108	2025-12-01 22:32:34 - Secured HEAD /actuator/health	1764628354309
+EVENTS	1764628369133	2025-12-01 22:32:46 - Securing GET /actuator/health	1764628366010
+EVENTS	1764628369133	2025-12-01 22:32:46 - Set SecurityContextHolder to anonymous SecurityContext	1764628366012
+EVENTS	1764628369133	2025-12-01 22:32:46 - Secured GET /actuator/health	1764628366012
+EVENTS	1764628369133	2025-12-01 22:32:46 - Securing GET /actuator/health	1764628366288
+EVENTS	1764628369133	2025-12-01 22:32:46 - Set SecurityContextHolder to anonymous SecurityContext	1764628366289
+EVENTS	1764628369133	2025-12-01 22:32:46 - Secured GET /actuator/health	1764628366289
+EVENTS	1764628369133	2025-12-01 22:32:46 - Securing GET /actuator/health	1764628366318
+EVENTS	1764628369133	2025-12-01 22:32:46 - Set SecurityContextHolder to anonymous SecurityContext	1764628366319
+EVENTS	1764628369133	2025-12-01 22:32:46 - Secured GET /actuator/health	1764628366319
+EVENTS	1764628389106	2025-12-01 22:33:04 - Securing HEAD /actuator/health	1764628384341
+EVENTS	1764628389106	2025-12-01 22:33:04 - Set SecurityContextHolder to anonymous SecurityContext	1764628384341
+EVENTS	1764628389106	2025-12-01 22:33:04 - Secured HEAD /actuator/health	1764628384342
+EVENTS	1764628399102	2025-12-01 22:33:16 - Securing GET /actuator/health	1764628396018
+EVENTS	1764628399102	2025-12-01 22:33:16 - Set SecurityContextHolder to anonymous SecurityContext	1764628396019
+EVENTS	1764628399102	2025-12-01 22:33:16 - Secured GET /actuator/health	1764628396019
+EVENTS	1764628399102	2025-12-01 22:33:16 - Securing GET /actuator/health	1764628396293
+EVENTS	1764628399102	2025-12-01 22:33:16 - Set SecurityContextHolder to anonymous SecurityContext	1764628396294
+EVENTS	1764628399102	2025-12-01 22:33:16 - Secured GET /actuator/health	1764628396295
+EVENTS	1764628399102	2025-12-01 22:33:16 - Securing GET /actuator/health	1764628396330
+EVENTS	1764628399102	2025-12-01 22:33:16 - Set SecurityContextHolder to anonymous SecurityContext	1764628396330
+EVENTS	1764628399102	2025-12-01 22:33:16 - Secured GET /actuator/health	1764628396331

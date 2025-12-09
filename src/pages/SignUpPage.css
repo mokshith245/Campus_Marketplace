@@ -1,0 +1,51 @@
+.signup-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.signup-page-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1.5rem;
+  background-color: #f7f9fa;
+}
+
+.signup-card {
+  width: 100%;
+  max-width: 400px;
+  background: white;
+  padding: 2.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.signup-card h2 {
+  margin: 0 0 2rem 0;
+  color: #008080;
+  text-align: center;
+  font-size: 1.75rem;
+}
+
+.signup-links {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.signup-links p {
+  margin: 0.75rem 0;
+  color: #666;
+}
+
+.signup-links .link {
+  color: #008080;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.signup-links .link:hover {
+  text-decoration: underline;
+}
+
